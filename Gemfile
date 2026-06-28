@@ -36,7 +36,7 @@ gem 'jwt', '~> 2.2.0'
 gem 'email_validator', '~> 1.6.0'
 gem 'validate_url', '~> 1.0.4'
 gem 'god', '~> 0.13.7', require: false
-gem 'arel-is-blank', '~> 1.0.0'
+# gem 'arel-is-blank', '~> 1.0.0'   # DROPPED — pulls standalone arel 9.0.0 (conflicts with Rails 6.1 built-in Arel); unused in app
 gem 'sentry-raven', '~> 3.1', require: false
 gem 'memoist', '~> 0.16.0'
 gem 'method-not-implemented', '~> 1.0.1'
