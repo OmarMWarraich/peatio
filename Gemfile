@@ -16,7 +16,7 @@ gem 'hashie', '~> 3.6.0'
 gem 'aasm', '~> 5.0.8'
 gem 'bunny', '~> 2.14.1'
 gem 'cancancan', '~> 3.1.0'
-gem 'enumerize', '~> 2.2.2'
+gem 'enumerize', '~> 2.5.0'   # 2.2.2 breaks on AR 6.1 (decorate_attribute_type); 2.6+ needs Ruby 2.7
 gem 'kaminari', '~> 1.2.1'
 gem 'rbtree', '~> 0.4.2'
 gem 'grape', '~> 1.3.1'
