@@ -101,11 +101,11 @@ issues, fixes, and patches to this project.
 
 ## Getting Started
 
-We advice to use [minimalistic environment](#minimalistic-local-development-environment-with-docker-compose) if you want to develop only Peatio and don't touch processes which interact with other components.
+We advice to use [minimalistic environment](#minimalistic-local-development-environment-with-docker compose) if you want to develop only Peatio and don't touch processes which interact with other components.
 
 Otherwise we advice to use [microkube based environment](#local-development-environment-with-microkube)
 
-### Minimalistic local development environment with docker-compose:
+### Minimalistic local development environment with docker compose:
 
 #### Prerequisites
 * [Docker](https://docs.docker.com/install/) installed
@@ -160,8 +160,8 @@ Barong manages roles and kyc level across all applications from the OpenDAX stac
 Start barong:
 
 ```sh
-$> docker-compose run --rm barong bash -c "./bin/link_config && ./bin/setup"
-$> docker-compose up -d barong
+$> docker compose run --rm barong bash -c "./bin/link_config && ./bin/setup"
+$> docker compose up -d barong
 ```
 
 This will output password for **admin@barong.io**. Default password is **`Qwerty123`**
@@ -171,8 +171,8 @@ This will output password for **admin@barong.io**. Default password is **`Qwerty
 Start peatio server
 
 ```sh
-$> docker-compose run --rm peatio bash -c "bundle exec rake db:create db:migrate db:seed"
-$> docker-compose up -d peatio
+$> docker compose run --rm peatio bash -c "bundle exec rake db:create db:migrate db:seed"
+$> docker compose up -d peatio
 ```
 
 After all of that you can start using Peatio in your browser just by following one of the hosts which you added earlier.

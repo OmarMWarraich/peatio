@@ -17,10 +17,10 @@ Then please do not report your issue here - you should instead report it to appr
 ### For local installation please use...
 
  - [Microkube](https://github.com/rubykube/microkube)
- - [Minimalistic local development environment with docker-compose](README.md) (ADVANCED)
+ - [Minimalistic local development environment with docker compose](README.md) (ADVANCED)
  - [Workbench](https://github.com/rubykube/workbench) (DEPRECATED since 2.0)
 
-Then please open an issue here **ONLY** if you use [Minimalistic local development environment with docker-compose](README.md):
+Then please open an issue here **ONLY** if you use [Minimalistic local development environment with docker compose](README.md):
 
 ### If your issue is...
   

@@ -6,7 +6,7 @@ source 'https://rubygems.org'
 ruby '~> 2.6'
 
 gem 'ransack', '~> 2.3.2'
-gem 'rails', '~> 5.2.4.5'
+gem 'rails', '~> 6.1.7'
 gem 'puma', '~> 3.12.2'
 gem 'mysql2', '~> 0.5.2'
 gem 'redis', '~> 4.1.2', require: ['redis', 'redis/connection/hiredis']
@@ -26,9 +26,9 @@ gem 'grape-swagger-ui', '~> 2.2.8'
 gem 'grape-swagger-entity', '~> 0.2.5'
 gem 'grape_logging', '~> 1.8.0'
 gem 'rack-attack', '~> 5.4.2'
-gem 'faraday', '~> 0.17'
-gem 'better-faraday', '~> 1.0.5'
-gem 'faraday_middleware', '~> 0.13.1'
+gem 'faraday', '~> 1.10'
+gem 'better-faraday', '~> 2.0.1'
+gem 'faraday_middleware', '~> 1.2.0'
 gem 'faye', '~> 1.4'
 gem 'eventmachine', '~> 1.2'
 gem 'em-synchrony', '~> 1.0'
@@ -45,21 +45,24 @@ gem 'jwt-multisig', '~> 1.0.0'
 gem 'cash-addr', '~> 0.2.0', require: 'cash_addr'
 gem 'digest-sha3', '~> 1.1.0'
 gem 'scout_apm', '~> 2.4', require: false
-gem 'peatio', '~> 2.6.3'
+gem 'peatio', '~> 3.1.1'
 gem 'irix', '~> 2.6.0'
 gem 'rack-cors', '~> 1.0.6', require: false
 gem 'jwt-rack', '~> 0.1.0', require: false
 gem 'env-tweaks', '~> 1.0.0'
-gem 'vault', '~> 0.12', require: false
+gem 'vault', '~> 0.17', require: false
 gem 'vault-rails', git: 'http://github.com/rubykube/vault-rails'
 gem 'bootsnap', '>= 1.1.0', require: false
-gem 'net-http-persistent', '~> 3.0.1'
+gem 'net-http-persistent', '~> 4.0.1'
 gem 'influxdb', '~> 0.7.0'
 gem 'safe_yaml', '~> 1.0.5', require: 'safe_yaml/load'
-gem 'composite_primary_keys', '~> 11.3.1'
+gem 'composite_primary_keys', '~> 13.0'
+gem 'nokogiri', '~> 1.13.10'             # 1.14+ needs Ruby ≥ 2.7; 1.15.7+ needs ≥ 3.2
+gem 'rails-html-sanitizer', '~> 1.4.4'   # 1.6.x drags in nokogiri ≥ 1.15.7 (Ruby ≥ 3.2)
+gem 'loofah', '~> 2.21.4'   # last Ruby 2.6-friendly line
 
 group :development, :test do
-  gem 'irb'
+  gem 'irb', '~> 1.5.1' 
   gem 'bump',         '~> 0.7'
   gem 'faker',        '~> 1.8'
   gem 'pry-byebug',   '~> 3.7'
